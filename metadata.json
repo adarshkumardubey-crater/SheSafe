@@ -1,0 +1,6 @@
+{
+  "name": "SheSafe",
+  "description": "Women's personal safety application for India with SOS alerts, Safety Circle, Safe Journey check-ins, nearby safe places search, fake call simulation, and emergency helplines.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
